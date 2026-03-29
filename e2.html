@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Basic Element Positioning</title>
+        <style>
+            header{
+                position: fixed;
+                top: 0px;
+                left: 0px;
+                width: 100%;
+                background-color: #05193a;
+                color: white;
+                align-items: center;
+                text-align: center;
+                height: 30px;
+                padding-top: 10px;
+            }
+            .special-content{
+                display: grid;
+                padding-top: 50px;
+            }
+            p{
+                background-color: aqua;
+                height: 20px;
+                text-align: center;
+                padding-top: 10px;
+            }
+            .container{
+                position: relative;
+                height: 150px;
+                margin: auto;
+                background-color: #ddd;
+                padding: 10px;
+                border: 1px solid #999;
+            }
+            
+            .absolute-box{
+                position: absolute;
+                right: 15px;
+                top: 15px;
+                background-color: red;
+                color: aliceblue;
+                border: 1px black;
+                padding: 20px;
+
+            }
+        </style>
+    </head>
+    <body>
+        <header>Fixed Position Header</header>
+        <div class="special-content">
+            <div class="content">
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+            </div>
+            <div class="content">
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+                <p>This is additional content to create scrolling.</p>
+            </div>
+        </div>
+        <div class="container">
+            This is a relatively positioned container
+            <div class="absolute-box">This box is absolutely positioned</div>
+        </div>
+    </body>
+</html>
